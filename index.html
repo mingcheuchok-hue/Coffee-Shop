@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Daily Grind Café | Freshly Brewed Daily</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo"><i class="fa-solid fa-mug-hot"></i> Daily Grind</a>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section">
+        <div class="hero-content">
+            <h1>Where Coffee Meets Community</h1>
+            <p>Sustainably sourced artisan coffee, house-baked pastries, and a cozy space to work or relax.</p>
+            <a href="#menu" class="cta-btn">View Our Menu</a>
+        </div>
+    </header>
+
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="section-title">Our Story</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Perfecting the Roast Since 2018</h3>
+                    <p>At The Daily Grind, coffee is more than just a morning routine—it’s an art form. We selectively source our beans from organic, fair-trade farms across Central America and East Africa.</p>
+                    <p>Our beans are micro-roasted weekly in-house to unlock unique flavor notes, then brewed to absolute perfection by baristas who genuinely care about your cup.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h4>100%</h4>
+                        <p>Arabica Certified</p>
+                    </div>
+                    <div class="stat-card">
+                        <h4>Baked Daily</h4>
+                        <p>Fresh Pastries</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="section menu-section">
+        <div class="container">
+            <h2 class="section-title">Our Menu Favorites</h2>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-img-box">
+                        <img src="https://i.pinimg.com/1200x/ef/ab/ac/efabac2183f3753193cd526999a5cfac.jpg" alt="Latte Art">
+                    </div>
+                    <h3>Vanilla Bean Latte</h3>
+                    <p>Rich espresso blended with velvety steamed milk and our signature house-made vanilla bean syrup.</p>
+                    <span class="price-tag">$4.75</span>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img-box">
+                        <img src="https://i.pinimg.com/736x/50/67/68/5067686b2c89c2536216225d39f738f6.jpg" alt="Pour Over Coffee">
+                    </div>
+                    <h3>Signature Pour Over</h3>
+                    <p>Single-origin Ethiopian beans precision-brewed slow to highlight bright, floral, and citrus profiles.</p>
+                    <span class="price-tag">$4.25</span>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img-box">
+                        <img src="https://i.pinimg.com/236x/cf/13/ba/cf13ba788b1db608b8c42496c7e99c2a.jpg" alt="Fresh Croissant">
+                    </div>
+                    <h3>Almond Croissant</h3>
+                    <p>Flaky, golden, multi-layered French pastry filled with sweet almond cream and topped with sliced almonds.</p>
+                    <span class="price-tag">$3.95</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">Find Your Table</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Catering & Events</h3>
+                    <p>Want a mobile espresso bar at your workspace or looking to host a small weekend gathering? Get in touch with us to set it up.</p>
+                    <p><i class="fa-solid fa-envelope"></i> hello@thedailyMCcafe.com</p>
+                    <p><i class="fa-solid fa-phone"></i> +855 853 587 91</p>
+                    <p><i class="fa-solid fa-location-dot"></i> 56st Rousey Keo Phom Penh</p>
+                </div>
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Inquiry sent! We\'ll get back to you within 24 hours.');">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email Address" required>
+                    <textarea rows="5" placeholder="Tell us about your event size, date, or custom pastry orders..." required></textarea>
+                    <button type="submit" class="submit-btn">Send Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 The Daily Grind Café. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-yelp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
